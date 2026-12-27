@@ -9,6 +9,7 @@
 
 <p align="center">
   <a href="https://discord.gg/VrdSrBvgxb"><img src="assets/join-discord.svg" height="56" alt="Join the Discord"></a>
+  <a href="https://monkeypeypey0-stack.github.io"><img src="assets/visit-website.svg" height="56" alt="Visit the Website"></a>
 </p>
 
 ### Projects
